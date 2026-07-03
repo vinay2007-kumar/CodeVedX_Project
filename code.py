@@ -1,5 +1,5 @@
 # ╔══════════════════════════════════════════════════════════════╗
-# ║      UTILITY USAGE PREDICTION TOOL — CodeAlpha Project 1    ║
+# ║      UTILITY USAGE PREDICTION TOOL — CodeVedX Project 1    ║
 # ║      Single-file · Self-installing · 100% Python            ║
 # ║                                                              ║
 # ║  HOW TO RUN:                                                 ║
